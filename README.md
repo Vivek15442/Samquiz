@@ -1,0 +1,2 @@
+# Samquiz
+Earning application
